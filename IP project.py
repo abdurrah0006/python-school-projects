@@ -1,3 +1,4 @@
+import os
 #Importing Libraries
 import tkinter as tk
 from tkinter import *
@@ -9,7 +10,7 @@ import pandas as pd
 
 
 #MySQL Connection
-sms = mysql.connector.connect( host='localhost',  user='root',  password='aaaaa', database='ana')
+sms = mysql.connector.connect( host=os.getenv('MYSQL_HOST', 'localhost'),  user=os.environ['MYSQL_USER'],  password=os.environ['MYSQL_PASSWORD'], database=os.getenv('MYSQL_DATABASE', 'ana'))
 cursor= sms.cursor()
 
 
