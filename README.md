@@ -6,6 +6,8 @@ A school team project covering student records, railway data and a stack in Pyth
 
 ![Python School Projects preview](screenshots/cover.webp)
 
+![A stack after pushing 42 onto the top](screenshots/view-1.webp)
+
 ## What it does
 
 A Tkinter interface manages student records. A separate exercise writes railway records to CSV, and a stack exercise demonstrates last-in-first-out behaviour.
